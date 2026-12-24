@@ -2,6 +2,69 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.0](https://github.com/jorblad/intranet/compare/v2.0.0...v3.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** This is a major dependency update and requires manual review before it is released.
+
+### Features
+
+* **deps:** update dependency @vue/test-utils to v2.6.0 ([#282](https://github.com/jorblad/intranet/issues/282)) ([a23fb8f](https://github.com/jorblad/intranet/commit/a23fb8f2be8122d276cf6a7c69a09813ca70a8cd))
+* **deps:** update dependency dompurify to v3.5.0 ([#291](https://github.com/jorblad/intranet/issues/291)) ([1a34809](https://github.com/jorblad/intranet/commit/1a348093641d6751d584397afe5df59d21dca97c))
+* **deps:** update dependency eslint-plugin-vue to v10.13.0 ([#298](https://github.com/jorblad/intranet/issues/298)) ([fb5401f](https://github.com/jorblad/intranet/commit/fb5401feb48b822cccd1988a00b70a7b1f71d52a))
+* **deps:** update dependency jsdom to v31.2.0 ([#311](https://github.com/jorblad/intranet/issues/311)) ([a9235ee](https://github.com/jorblad/intranet/commit/a9235ee7b30f9d57a4d562b08b21439ff9b40c67))
+* **deps:** update dependency marked to v18.3.0 ([#292](https://github.com/jorblad/intranet/issues/292)) ([92d1de5](https://github.com/jorblad/intranet/commit/92d1de55a1b1ecd01166aaa24e4fdac437460f8c))
+* **deps:** update dependency vue-router to v5.7.0 ([#310](https://github.com/jorblad/intranet/issues/310)) ([7cb0875](https://github.com/jorblad/intranet/commit/7cb0875e1a639e7223f31b79b738b315b897bd5d))
+* **deps:** update frontend dependencies ([#280](https://github.com/jorblad/intranet/issues/280)) ([6f1263f](https://github.com/jorblad/intranet/commit/6f1263fe676e2e75aeb5c26729b09171530a8307))
+* **deps:** update frontend dependencies ([#288](https://github.com/jorblad/intranet/issues/288)) ([814a785](https://github.com/jorblad/intranet/commit/814a785948311eb156a2d6f418a4cafed999ee7f))
+* **deps:** update frontend dependencies ([#295](https://github.com/jorblad/intranet/issues/295)) ([7ee415a](https://github.com/jorblad/intranet/commit/7ee415a2e02c5de1c5d8910ace9f9bd989b9d76e))
+* **deps:** update frontend dependencies ([#297](https://github.com/jorblad/intranet/issues/297)) ([7e0e8b7](https://github.com/jorblad/intranet/commit/7e0e8b7432139021a54bd46d461d1682c2ed6506))
+* **deps:** update frontend dependencies ([#299](https://github.com/jorblad/intranet/issues/299)) ([b70440c](https://github.com/jorblad/intranet/commit/b70440c9130499e127392fba6c36204db633cb27))
+* **deps:** update frontend dependencies ([#301](https://github.com/jorblad/intranet/issues/301)) ([9e654f0](https://github.com/jorblad/intranet/commit/9e654f08d870cf4860fe58301544fbbe205441b3))
+* **deps:** update frontend dependencies ([#304](https://github.com/jorblad/intranet/issues/304)) ([ce864cb](https://github.com/jorblad/intranet/commit/ce864cbdad4d43ed02ce09a920b64cd3d0ce8a54))
+* **deps:** update frontend dependencies ([#308](https://github.com/jorblad/intranet/issues/308)) ([8c2ade5](https://github.com/jorblad/intranet/commit/8c2ade5cd0f0a73adb55449ab57d926af02162fe))
+* **deps:** update frontend dependencies ([#309](https://github.com/jorblad/intranet/issues/309)) ([db90348](https://github.com/jorblad/intranet/commit/db90348175b33dbaee0c231b65b4adf3f1eee955))
+* **deps:** update frontend dependencies ([#312](https://github.com/jorblad/intranet/issues/312)) ([017d213](https://github.com/jorblad/intranet/commit/017d2133d9f3374535e09bb00e948d91d8a08347))
+* **deps:** update frontend dependencies ([#313](https://github.com/jorblad/intranet/issues/313)) ([b31eae6](https://github.com/jorblad/intranet/commit/b31eae6e35b4c59849867d579199e19436442a52))
+* **deps:** update frontend dependencies ([#325](https://github.com/jorblad/intranet/issues/325)) ([1f1722a](https://github.com/jorblad/intranet/commit/1f1722ae2240e423f27c8911e96fbcdd3a092975))
+* **deps:** update frontend dependencies ([#326](https://github.com/jorblad/intranet/issues/326)) ([d618f60](https://github.com/jorblad/intranet/commit/d618f60ef12863ec9ab411d56b56a790aa2bea5f))
+* **deps:** update frontend dependencies ([#327](https://github.com/jorblad/intranet/issues/327)) ([b532923](https://github.com/jorblad/intranet/commit/b532923afbac73234bd93dfe93db500350c70eae))
+* **deps:** Update postgres Docker tag to v19 ([#289](https://github.com/jorblad/intranet/issues/289)) ([65071b3](https://github.com/jorblad/intranet/commit/65071b36a3277e30b719aade86f45bf0dc208a23))
+
+
+### Bug Fixes
+
+* **deps:** update dependency @intlify/unplugin-vue-i18n to v11.2.10 ([#322](https://github.com/jorblad/intranet/issues/322)) ([eee4657](https://github.com/jorblad/intranet/commit/eee4657c8c11a547cf2683265596fc428f8f42f5))
+* **deps:** update dependency @intlify/unplugin-vue-i18n to v11.2.9 ([#300](https://github.com/jorblad/intranet/issues/300)) ([79ab70c](https://github.com/jorblad/intranet/commit/79ab70c2461ebf7241c1b914d5d57be637ca0367))
+* **deps:** update dependency dompurify to v3.4.18 ([#281](https://github.com/jorblad/intranet/issues/281)) ([e2a837b](https://github.com/jorblad/intranet/commit/e2a837b99cb1849ad9be8631cbb534bd3eefceb0))
+* **deps:** update dependency dompurify to v3.5.2 ([#323](https://github.com/jorblad/intranet/issues/323)) ([4d15782](https://github.com/jorblad/intranet/commit/4d15782ae4a0caf1540e8fb84610f073f4528340))
+* **deps:** update dependency marked to v18.2.1 ([#283](https://github.com/jorblad/intranet/issues/283)) ([3c34d68](https://github.com/jorblad/intranet/commit/3c34d6834e15e82e85367c282d7d32fe0f091bd2))
+* **deps:** update dependency prettier to v3.10.3 ([#314](https://github.com/jorblad/intranet/issues/314)) ([4185ec7](https://github.com/jorblad/intranet/commit/4185ec72ae51192990dbd6bbefcebebd18777d67))
+* **deps:** update dependency quasar to v2.35.5 ([#285](https://github.com/jorblad/intranet/issues/285)) ([d055185](https://github.com/jorblad/intranet/commit/d05518531ba1b113c97e462d0864851dbb4c8570))
+* **deps:** update dependency quasar to v2.35.6 ([#290](https://github.com/jorblad/intranet/issues/290)) ([eb1aa14](https://github.com/jorblad/intranet/commit/eb1aa142d13e751df565f77eb95a247a002963e7))
+* **deps:** update dependency vite to v8.4.5 ([#324](https://github.com/jorblad/intranet/issues/324)) ([40ba0bc](https://github.com/jorblad/intranet/commit/40ba0bc24df51731f91d85b8696a330a8b91b7f6))
+* **deps:** update dependency vitest to v5.1.1 ([#287](https://github.com/jorblad/intranet/issues/287)) ([a53f30b](https://github.com/jorblad/intranet/commit/a53f30bb8023f7c1ef340ce9ec5d8950d38f4fff))
+* **deps:** update dependency vitest to v5.1.2 ([#293](https://github.com/jorblad/intranet/issues/293)) ([7c9e19e](https://github.com/jorblad/intranet/commit/7c9e19ec5d6c3bfc19046473a740c7f00057a1be))
+* **deps:** update dependency vue to v3.5.48 ([#320](https://github.com/jorblad/intranet/issues/320)) ([37d277a](https://github.com/jorblad/intranet/commit/37d277a03fd28f491e785865049faa105e5bf0f9))
+* **deps:** update dependency vue-i18n to v11.4.21 ([#284](https://github.com/jorblad/intranet/issues/284)) ([33f5694](https://github.com/jorblad/intranet/commit/33f56946db208daf8e358f2b30dace879875db4b))
+* **deps:** update dependency vue-i18n to v11.4.22 ([#286](https://github.com/jorblad/intranet/issues/286)) ([07f1381](https://github.com/jorblad/intranet/commit/07f1381bcad203c489a7d9c4d0c24c5f7ae954ab))
+* **deps:** update dependency vue-i18n to v11.4.24 ([#294](https://github.com/jorblad/intranet/issues/294)) ([96de71e](https://github.com/jorblad/intranet/commit/96de71eb2743c6d8fa4ac2399608340051470269))
+* **deps:** update dependency vue-i18n to v11.4.26 ([#306](https://github.com/jorblad/intranet/issues/306)) ([0674b32](https://github.com/jorblad/intranet/commit/0674b32ef5e8c9730c39c87c3e91892681568874))
+* **deps:** update dependency vue-i18n to v11.5.2 ([#317](https://github.com/jorblad/intranet/issues/317)) ([2c37bed](https://github.com/jorblad/intranet/commit/2c37bedf8b57c2a6cfd15a7fe1c21f74afa999ca))
+* **deps:** update dependency vue-router to v5.5.1 ([#278](https://github.com/jorblad/intranet/issues/278)) ([1670b14](https://github.com/jorblad/intranet/commit/1670b1495a04d0b2e4060cfac1dd0394d246032a))
+* **deps:** update dependency vue-router to v5.5.3 ([#296](https://github.com/jorblad/intranet/issues/296)) ([9ac79cf](https://github.com/jorblad/intranet/commit/9ac79cf20ab18b7d6023929eef5970152ee474c0))
+* **deps:** update dependency vue-router to v5.7.2 ([#318](https://github.com/jorblad/intranet/issues/318)) ([85c35df](https://github.com/jorblad/intranet/commit/85c35dfb23b1e7911acc3c584936361f5761321b))
+* **deps:** update dependency vue-router to v5.7.6 ([#321](https://github.com/jorblad/intranet/issues/321)) ([252e785](https://github.com/jorblad/intranet/commit/252e78572ae14f38a87843c4cb5384e2263467e8))
+* **deps:** update dependency vue-router to v5.7.7 ([#328](https://github.com/jorblad/intranet/issues/328)) ([861a681](https://github.com/jorblad/intranet/commit/861a681c11dfebeb804f8229dd373e52c5d99cf5))
+* **deps:** update frontend dependencies ([#303](https://github.com/jorblad/intranet/issues/303)) ([5f0ace9](https://github.com/jorblad/intranet/commit/5f0ace9757015f370ea8c9ffcfee5f2a783f45f6))
+* **deps:** update frontend dependencies ([#307](https://github.com/jorblad/intranet/issues/307)) ([2f62b88](https://github.com/jorblad/intranet/commit/2f62b8817af1d35cde24f645e7ead6fbb047eb41))
+* **deps:** update frontend dependencies ([#315](https://github.com/jorblad/intranet/issues/315)) ([8e92eb8](https://github.com/jorblad/intranet/commit/8e92eb81bdfd9daf325439f13fe5da9e1f572302))
+* **deps:** update frontend dependencies ([#316](https://github.com/jorblad/intranet/issues/316)) ([8be8060](https://github.com/jorblad/intranet/commit/8be8060a6c581023bb470a7a25851d02f40c6480))
+* **deps:** update frontend dependencies ([#319](https://github.com/jorblad/intranet/issues/319)) ([bd09244](https://github.com/jorblad/intranet/commit/bd092443de39a382f8ce6c7729c594c209084868))
+* **deps:** update frontend dependencies to v3.10.2 ([#305](https://github.com/jorblad/intranet/issues/305)) ([ad44966](https://github.com/jorblad/intranet/commit/ad449662b5010b982ebe2e7aa67906f553100a4f))
+
 ## [2.0.0](https://github.com/jorblad/intranet/compare/v1.0.0...v2.0.0) (2026-11-13)
 
 
